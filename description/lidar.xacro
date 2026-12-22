@@ -4,7 +4,7 @@
     <joint name="laser_joint" type="fixed">
         <parent link="chassis"/>
         <child link="laser_frame"/>
-        <origin xyz="0.1045 0 0.176" rpy="0 0 0"/>
+        <origin xyz="0.106 0 0.1745" rpy="0 0 0"/>
     </joint>
 
     <link name="laser_frame">
